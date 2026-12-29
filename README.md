@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة apache_hamilton للغة APL
 
 مكتبة hamilton للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hamilton`.
